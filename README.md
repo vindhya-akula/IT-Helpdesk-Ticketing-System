@@ -16,5 +16,3 @@ Operations and support teams handle high volumes of daily requests that require 
 * *Automation:* Assignment Rules, Escalation Rules, Validation Rules, Salesforce Flows
 * *Reporting:* Salesforce Reports & Dashboards
 
-## 📸 Screenshots
-(Tip: Upload 2–3 screenshots of your Case Record page, Assignment Rules, and Support Dashboard into a screenshots folder in this repo and link them here so recruiters can view your work without logging into Salesforce.)
