@@ -43,14 +43,23 @@ Escalation checks run periodically, so reassignment can happen a little after th
 Add images to a `screenshots/` folder and reference them here:
 
 - `case-form.png`: new case form with Priority default
+- ![Case form](screenshots/case-form.png)
 - `validation-error.png`: validation rule error
-- `queue.png`: IT Helpdesk queue
-- `assignment-rule.png`: IT Helpdesk routing
+- ![Case form](screenshots/validation-rule.png)
+- `queue.png`: IT Helpdesk queue (supports Case)
+- ![Case form](screenshots/queue.png)
+- `assignment-rule.png`: IT Helpdesk Routing rule (active)
+- ![Case form](screenshots/assignment-rule.png)
 - `escalation-rule.png`: escalation rule entry and action
+- ![Case form](screenshots/escalation-rule.png)
 - `escalated-cases.png`: case list showing escalated cases and new owner
+- ![Case form](screenshots/escalated-cases.png)
 - `escalation-email.png`: escalation email
+- ![Case form](screenshots/escalation-email.png)
 - `reports.png`: the three reports
+- ![Case form](screenshots/reports.png)
 - `dashboard.png`: IT Helpdesk Dashboard
+- ![Case form](screenshots/dashboard.png)
 
 ## Tech
 
