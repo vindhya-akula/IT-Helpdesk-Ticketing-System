@@ -58,8 +58,8 @@ Add images to a `screenshots/` folder and reference them here:
 - ![Case form](screenshots/escalation-email.png)
 - `reports.png`: the three reports
 - ![Case form](screenshots/reports.png)
-- `dashboard.png`: IT Helpdesk Dashboard
-- ![Case form](screenshots/dashboard.png)
+- `dashboards.png`: IT Helpdesk Dashboard
+- ![Case form](screenshots/dashboards.png)
 
 ## Tech
 
